@@ -1,0 +1,22 @@
+{
+  "name": "Skyline Roofing Co.",
+  "short_name": "Skyline",
+  "description": "Design-led residential and commercial roofing across the USA, Canada and Australia.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#242424",
+  "icons": [
+    {
+      "src": "/favicon-64.png",
+      "sizes": "64x64",
+      "type": "image/png"
+    },
+    {
+      "src": "/favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

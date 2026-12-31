@@ -1,0 +1,136 @@
+.intro {
+  margin-bottom: clamp(40px, 5vw, 72px);
+}
+
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px 32px;
+  flex-wrap: wrap;
+  padding-bottom: 20px;
+  margin-bottom: clamp(26px, 3.4vw, 44px);
+  border-bottom: 1px solid var(--color-line);
+}
+
+.inverse .top {
+  border-bottom-color: var(--color-line-inverse);
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-charcoal);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.eyebrow::before {
+  content: '';
+  flex: none;
+  width: 28px;
+  height: 2px;
+  background: var(--color-orange);
+}
+
+.inverse .eyebrow {
+  color: var(--color-ink-inverse);
+}
+
+.inverse .title :global(.accent) {
+  color: var(--color-orange);
+}
+
+.action {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(280px, 0.85fr);
+  column-gap: clamp(32px, 6vw, 96px);
+  align-items: end;
+}
+
+.title {
+  max-width: 780px;
+  font-size: clamp(2.3rem, 4.35vw, 4.05rem);
+  font-weight: 700;
+  line-height: 0.99;
+  letter-spacing: -0.042em;
+}
+
+.lede {
+  justify-self: end;
+  max-width: 440px;
+  padding-bottom: 4px;
+  color: var(--color-ink-muted);
+  font-size: clamp(0.975rem, 1.15vw, 1.0625rem);
+  line-height: 1.7;
+}
+
+.lede p + p {
+  margin-top: 0.9em;
+}
+
+.inverse .lede {
+  color: var(--color-ink-inverse-muted);
+}
+
+.compact {
+  margin-bottom: clamp(32px, 4vw, 54px);
+}
+
+.compact .title {
+  font-size: clamp(2.1rem, 3.6vw, 3.3rem);
+}
+
+.stacked {
+  margin-bottom: 0;
+}
+
+.stacked .main {
+  grid-template-columns: 1fr;
+  row-gap: 22px;
+}
+
+.stacked .title {
+  max-width: 700px;
+  font-size: clamp(2.25rem, 3.65vw, 3.45rem);
+}
+
+.stacked .lede {
+  justify-self: start;
+  max-width: 610px;
+  padding-bottom: 0;
+}
+
+@media (max-width: 900px) {
+  .main {
+    grid-template-columns: 1fr;
+    row-gap: 22px;
+  }
+
+  .lede {
+    justify-self: start;
+    max-width: 560px;
+  }
+}
+
+@media (max-width: 600px) {
+  .top {
+    align-items: flex-start;
+  }
+
+  .title {
+    font-size: clamp(2.1rem, 9.2vw, 2.7rem);
+  }
+}

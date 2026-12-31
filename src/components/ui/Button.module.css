@@ -1,0 +1,132 @@
+.button {
+  --btn-bg: var(--color-orange);
+  --btn-fg: var(--color-charcoal);
+  --btn-border: transparent;
+  --btn-bg-hover: var(--color-orange-deep);
+  --btn-fg-hover: var(--color-charcoal);
+  --btn-border-hover: transparent;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 48px;
+  padding: 0 22px;
+  border: 1px solid var(--btn-border);
+  border-radius: var(--radius-xs);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  transition:
+    background-color 0.22s var(--ease-standard),
+    color 0.22s var(--ease-standard),
+    border-color 0.22s var(--ease-standard),
+    transform 0.22s var(--ease-out);
+}
+
+.button:hover {
+  background: var(--btn-bg-hover);
+  color: var(--btn-fg-hover);
+  border-color: var(--btn-border-hover);
+}
+
+.button:active {
+  transform: translateY(1px);
+}
+
+.button svg {
+  flex: none;
+  transition: transform 0.25s var(--ease-out);
+}
+
+.button:hover svg {
+  transform: translate(2px, -2px);
+}
+
+.iconStart:hover svg {
+  transform: translateX(-2px);
+}
+
+.button:disabled,
+.button[aria-disabled='true'] {
+  opacity: 0.55;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Sizes */
+.sm {
+  min-height: 44px;
+  padding: 0 18px;
+  font-size: 0.8125rem;
+}
+
+.md {
+  min-height: 50px;
+  padding: 0 24px;
+}
+
+.lg {
+  min-height: 56px;
+  padding: 0 28px;
+  font-size: 0.9375rem;
+}
+
+/* Variants */
+.primary {
+  --btn-bg: var(--color-orange);
+  --btn-fg: var(--color-charcoal);
+  --btn-bg-hover: #ff8220;
+}
+
+.dark {
+  --btn-bg: var(--color-charcoal);
+  --btn-fg: var(--color-white);
+  --btn-bg-hover: #161616;
+  --btn-fg-hover: var(--color-white);
+}
+
+.light {
+  --btn-bg: var(--color-white);
+  --btn-fg: var(--color-charcoal);
+  --btn-bg-hover: var(--color-ivory);
+  --btn-fg-hover: var(--color-charcoal);
+}
+
+.ghostLight {
+  --btn-bg: rgba(255, 255, 255, 0.06);
+  --btn-fg: var(--color-white);
+  --btn-border: rgba(255, 255, 255, 0.42);
+  --btn-bg-hover: var(--color-white);
+  --btn-fg-hover: var(--color-charcoal);
+  --btn-border-hover: var(--color-white);
+}
+
+.outlineDark {
+  --btn-bg: transparent;
+  --btn-fg: var(--color-charcoal);
+  --btn-border: var(--color-line-strong);
+  --btn-bg-hover: var(--color-charcoal);
+  --btn-fg-hover: var(--color-white);
+  --btn-border-hover: var(--color-charcoal);
+}
+
+.dark:focus-visible,
+.primary:focus-visible {
+  outline-color: var(--color-charcoal);
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.75);
+}
+
+.ghostLight:focus-visible {
+  outline-color: var(--color-orange);
+}
+
+.button svg {
+  width: 1.1em;
+  height: 1.1em;
+}
